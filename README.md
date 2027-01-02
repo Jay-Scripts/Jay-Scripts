@@ -40,8 +40,8 @@ Hi, I'm Cornelio, a full-stack software engineer from Manila. I specialize in re
 <td><b><a href="https://github.com/Jay-Scripts/CAR-RENTAL-SYSTEM-">Car Rental System</a></b>, 2025<br>Three role-based apps sharing one booking lifecycle<br><sub>PHP, MySQL, JavaScript, Tailwind CSS, PHPMailer, Dompdf</sub></td>
 </tr>
 <tr>
-<td width="36%"><a href="https://jay-scripts.github.io/My-Website-Portfolio-v2/#work"><img src="assets/cover-grc-queue.webp" width="260" alt="GRC Queuing System cover"></a></td>
-<td><b><a href="https://jay-scripts.github.io/My-Website-Portfolio-v2/#work">GRC Queuing System</a></b>, 2025<br>Three offices on one live queue, from kiosk to display<br><sub>PHP, MySQL, JavaScript, Tailwind CSS</sub></td>
+<td width="36%"><a href="https://jay-scripts.github.io/My-Website-Portfolio-v2/#work"><img src="assets/cover-school-queue.webp" width="260" alt="School Queueing System cover"></a></td>
+<td><b><a href="https://jay-scripts.github.io/My-Website-Portfolio-v2/#work">School Queueing System</a></b>, 2025<br>Three offices on one live queue, from kiosk to display<br><sub>PHP, MySQL, JavaScript, Tailwind CSS</sub></td>
 </tr>
 <tr>
 <td width="36%"><a href="https://jay-scripts.github.io/My-Website-Portfolio-v2/#work"><img src="assets/cover-tsis-enrollment.webp" width="260" alt="TSIS Enrollment System cover"></a></td>

@@ -10,7 +10,7 @@ const projects = [
   ["Portfolio v1", 2026],
   ["Smart POS", 2025],
   ["Car Rental", 2025],
-  ["GRC Queuing", 2025],
+  ["School Queueing", 2025],
   ["TSIS Enrollment", 2024],
   ["Big Brew POS", 2024],
 ];
